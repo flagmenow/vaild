@@ -213,14 +213,16 @@
       "status": "banned",
       "hitCount": 0,
       "lastSeen": 1798390490,
-      "linkedHwids": [],
+      "linkedHwids": [
+        "f4fe9a691eeb77e95528bf5abd212942cd23a2143337e5224f088897dc7f3f03"
+      ],
       "accounts": {
         "11509239118": {
           "username": "tenso608",
           "displayName": "tenso608",
           "userId": 11509239118,
           "firstSeen": 1798390490,
-          "lastSeen": 1798390490,
+          "lastSeen": 1798390491,
           "hits": 0,
           "executors": [
             "Delta"
@@ -406,6 +408,13 @@
     "f4fe9a691eeb77e95528bf5abd212942cd23a2143337e5224f088897dc7f3f03": [
       {
         "at": 1798390490,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 11509239118,
+        "username": "tenso608"
+      },
+      {
+        "at": 1798390491,
         "reason": "Tampering: Tampering",
         "by": "antitamper",
         "userId": 11509239118,
