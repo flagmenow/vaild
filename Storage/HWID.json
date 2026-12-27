@@ -230,6 +230,31 @@
           "games": []
         }
       }
+    },
+    "53a26557cee9467336ffe9a647eb9f40f4a4d9d03fcf859e1a03995c34d1a6a3": {
+      "username": "Lost_me25",
+      "displayName": "Lost_me25",
+      "userId": 12103484903,
+      "bannedAt": 1798405275,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798405275,
+      "linkedHwids": [],
+      "accounts": {
+        "12103484903": {
+          "username": "Lost_me25",
+          "displayName": "Lost_me25",
+          "userId": 12103484903,
+          "firstSeen": 1798405275,
+          "lastSeen": 1798405275,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
     }
   },
   "violations": {
@@ -427,6 +452,15 @@
         "userId": 11509239118,
         "username": "tenso608"
       }
+    ],
+    "53a26557cee9467336ffe9a647eb9f40f4a4d9d03fcf859e1a03995c34d1a6a3": [
+      {
+        "at": 1798405275,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 12103484903,
+        "username": "Lost_me25"
+      }
     ]
   },
   "linkedHwids": {
@@ -462,6 +496,9 @@
     ],
     "11509239118": [
       "f4fe9a691eeb77e95528bf5abd212942cd23a2143337e5224f088897dc7f3f03"
+    ],
+    "12103484903": [
+      "53a26557cee9467336ffe9a647eb9f40f4a4d9d03fcf859e1a03995c34d1a6a3"
     ]
   }
 }
