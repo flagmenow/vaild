@@ -1,0 +1,414 @@
+{
+  "banned_hwids": {
+    "b0dac35d31fcb9d9d784fa6b35b451cccbd792f746fc2bd603f20792775842e0": {
+      "username": "gbrght9",
+      "displayName": "gbrght9",
+      "userId": 12189830075,
+      "bannedAt": 1798084469,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798084469,
+      "linkedHwids": [],
+      "accounts": {
+        "12189830075": {
+          "username": "gbrght9",
+          "displayName": "gbrght9",
+          "userId": 12189830075,
+          "firstSeen": 1798084469,
+          "lastSeen": 1798084469,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
+    },
+    "9c1f342cefda62f2ad6cf9ae0173debaca23b2f96bd696180dda2d16eefa1d28": {
+      "username": "boy1212245",
+      "displayName": "boy1212245",
+      "userId": 7682206227,
+      "bannedAt": 1798178910,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798178910,
+      "linkedHwids": [
+        "9c1f342cefda62f2ad6cf9ae0173debaca23b2f96bd696180dda2d16eefa1d28"
+      ],
+      "accounts": {
+        "7682206227": {
+          "username": "boy1212245",
+          "displayName": "boy1212245",
+          "userId": 7682206227,
+          "firstSeen": 1798178910,
+          "lastSeen": 1798178910,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
+    },
+    "0bd1f2725a1a7c51c1cd2e8b7f9b3fef0e5a9c753ee84bea708eefbee6832fbd": {
+      "username": "elmen64tt",
+      "displayName": "elmen64tt",
+      "userId": 5550319793,
+      "bannedAt": 1798342682,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798342682,
+      "linkedHwids": [
+        "0bd1f2725a1a7c51c1cd2e8b7f9b3fef0e5a9c753ee84bea708eefbee6832fbd"
+      ],
+      "accounts": {
+        "5550319793": {
+          "username": "elmen64tt",
+          "displayName": "elmen64tt",
+          "userId": 5550319793,
+          "firstSeen": 1798342682,
+          "lastSeen": 1798342682,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
+    },
+    "b7aac9b3876e3f67d81e4ba4a5cc31cffb249421274147dc245ee2daaf7843c0": {
+      "username": "roblox_user_10050148238",
+      "displayName": "roblox_user_10050148238",
+      "userId": 10050148238,
+      "bannedAt": 1798342888,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798342888,
+      "linkedHwids": [],
+      "accounts": {
+        "10050148238": {
+          "username": "roblox_user_10050148238",
+          "displayName": "roblox_user_10050148238",
+          "userId": 10050148238,
+          "firstSeen": 1798342888,
+          "lastSeen": 1798342888,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
+    },
+    "77b594dada6c9c82bddcca7bcf82d90c4f9dfd65f3ef3947b897ba075cec469d": {
+      "username": "vtlkttk0",
+      "displayName": "vtlkttk0",
+      "userId": 12312382835,
+      "bannedAt": 1798347631,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798347631,
+      "linkedHwids": [],
+      "accounts": {
+        "12312382835": {
+          "username": "vtlkttk0",
+          "displayName": "vtlkttk0",
+          "userId": 12312382835,
+          "firstSeen": 1798347631,
+          "lastSeen": 1798347631,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
+    },
+    "dc4c1df302297fe4dcb27c88c307d7c85071891a1ef6c293d31416e8675a26d1": {
+      "username": "blah_blah9873",
+      "displayName": "blah_blah9873",
+      "userId": 12302764568,
+      "bannedAt": 1798349314,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798349314,
+      "linkedHwids": [],
+      "accounts": {
+        "12302764568": {
+          "username": "blah_blah9873",
+          "displayName": "blah_blah9873",
+          "userId": 12302764568,
+          "firstSeen": 1798349314,
+          "lastSeen": 1798349314,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
+    },
+    "b8cb78b3a47b7b608120b4d625a1aa8b73db3377f3e4674356f65083d445b7c5": {
+      "username": "porui81",
+      "displayName": "porui81",
+      "userId": 7341578003,
+      "bannedAt": 1798354940,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798354940,
+      "linkedHwids": [],
+      "accounts": {
+        "7341578003": {
+          "username": "porui81",
+          "displayName": "porui81",
+          "userId": 7341578003,
+          "firstSeen": 1798354940,
+          "lastSeen": 1798354940,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
+    },
+    "acb0223da278c9546ccd23bc9d42abe6bd6712f50b19aa889e64f5ad86cbfc27": {
+      "username": "cjhermo_tito",
+      "displayName": "cjhermo_tito",
+      "userId": 11368885826,
+      "bannedAt": 1798358008,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798358008,
+      "linkedHwids": [],
+      "accounts": {
+        "11368885826": {
+          "username": "cjhermo_tito",
+          "displayName": "cjhermo_tito",
+          "userId": 11368885826,
+          "firstSeen": 1798358008,
+          "lastSeen": 1798358008,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
+    }
+  },
+  "violations": {
+    "e022c8c1450ac6c8f0b4070535e7bb2dfef71104a09ab6957c671fdb372f9c8f": {
+      "username": "SchoolDatabase",
+      "displayName": "bedbites",
+      "userId": 5513398112,
+      "bannedAt": 1793481824,
+      "reason": "Banned by admin",
+      "status": "unbanned",
+      "hitCount": 50,
+      "lastSeen": 1793601740,
+      "linkedHwids": [
+        "e022c8c1450ac6c8f0b4070535e7bb2dfef71104a09ab6957c671fdb372f9c8f"
+      ],
+      "accounts": {
+        "5513398112": {
+          "username": "SchoolDatabase",
+          "displayName": "bedbites",
+          "userId": 5513398112,
+          "firstSeen": 1793481824,
+          "lastSeen": 1793601740,
+          "hits": 30,
+          "executors": [
+            "Real",
+            "unknown"
+          ],
+          "games": [
+            "Ugc"
+          ]
+        }
+      },
+      "unbannedAt": 1793601768,
+      "rebannedAt": 1793601732
+    },
+    "d9b11008d9cc2c9382e8379be\n330f2a9fcad1f21bf95c34eda1\n818b43e144291": {
+      "username": "?",
+      "displayName": "?",
+      "userId": 0,
+      "bannedAt": 1797032101,
+      "reason": "Banned by admin",
+      "status": "unbanned",
+      "hitCount": 0,
+      "lastSeen": 1797032101,
+      "linkedHwids": [],
+      "accounts": {},
+      "unbannedAt": 1797032105
+    },
+    "d9b11008d9cc2c9382e8379be330f2a9fcad1f21bf95c34eda1818b43e144291": {
+      "username": "?",
+      "displayName": "?",
+      "userId": 0,
+      "bannedAt": 1796788750,
+      "reason": "Banned by admin",
+      "status": "unbanned",
+      "hitCount": 0,
+      "lastSeen": 1796788750,
+      "linkedHwids": [],
+      "accounts": {},
+      "unbannedAt": 1797048646
+    },
+    "f1a4927a203320d4ea0a9d8b553d3e04a2e7ac6211d4c686a1f0457f545a6491": {
+      "username": "LayAJew",
+      "displayName": "LayAJew",
+      "userId": 9790909462,
+      "bannedAt": 1798074423,
+      "reason": "Tampering: Tampering",
+      "status": "unbanned",
+      "hitCount": 0,
+      "lastSeen": 1798074423,
+      "linkedHwids": [
+        "f1a4927a203320d4ea0a9d8b553d3e04a2e7ac6211d4c686a1f0457f545a6491"
+      ],
+      "accounts": {
+        "9790909462": {
+          "username": "LayAJew",
+          "displayName": "LayAJew",
+          "userId": 9790909462,
+          "firstSeen": 1798074423,
+          "lastSeen": 1798074423,
+          "hits": 0,
+          "executors": [
+            "Real"
+          ],
+          "games": []
+        }
+      },
+      "unbannedAt": 1798075452
+    },
+    "b0dac35d31fcb9d9d784fa6b35b451cccbd792f746fc2bd603f20792775842e0": [
+      {
+        "at": 1798084469,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 12189830075,
+        "username": "gbrght9"
+      }
+    ],
+    "9c1f342cefda62f2ad6cf9ae0173debaca23b2f96bd696180dda2d16eefa1d28": [
+      {
+        "at": 1798178910,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 7682206227,
+        "username": "boy1212245"
+      },
+      {
+        "at": 1798178910,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 7682206227,
+        "username": "boy1212245"
+      }
+    ],
+    "0bd1f2725a1a7c51c1cd2e8b7f9b3fef0e5a9c753ee84bea708eefbee6832fbd": [
+      {
+        "at": 1798342682,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 5550319793,
+        "username": "elmen64tt"
+      },
+      {
+        "at": 1798342682,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 5550319793,
+        "username": "elmen64tt"
+      }
+    ],
+    "b7aac9b3876e3f67d81e4ba4a5cc31cffb249421274147dc245ee2daaf7843c0": [
+      {
+        "at": 1798342888,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 10050148238,
+        "username": "roblox_user_10050148238"
+      }
+    ],
+    "77b594dada6c9c82bddcca7bcf82d90c4f9dfd65f3ef3947b897ba075cec469d": [
+      {
+        "at": 1798347631,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 12312382835,
+        "username": "vtlkttk0"
+      }
+    ],
+    "dc4c1df302297fe4dcb27c88c307d7c85071891a1ef6c293d31416e8675a26d1": [
+      {
+        "at": 1798349314,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 12302764568,
+        "username": "blah_blah9873"
+      }
+    ],
+    "b8cb78b3a47b7b608120b4d625a1aa8b73db3377f3e4674356f65083d445b7c5": [
+      {
+        "at": 1798354940,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 7341578003,
+        "username": "porui81"
+      }
+    ],
+    "acb0223da278c9546ccd23bc9d42abe6bd6712f50b19aa889e64f5ad86cbfc27": [
+      {
+        "at": 1798358008,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 11368885826,
+        "username": "cjhermo_tito"
+      }
+    ]
+  },
+  "linkedHwids": {
+    "5513398112": [
+      "e022c8c1450ac6c8f0b4070535e7bb2dfef71104a09ab6957c671fdb372f9c8f"
+    ],
+    "9790909462": [
+      "f1a4927a203320d4ea0a9d8b553d3e04a2e7ac6211d4c686a1f0457f545a6491"
+    ],
+    "12189830075": [
+      "b0dac35d31fcb9d9d784fa6b35b451cccbd792f746fc2bd603f20792775842e0"
+    ],
+    "7682206227": [
+      "9c1f342cefda62f2ad6cf9ae0173debaca23b2f96bd696180dda2d16eefa1d28"
+    ],
+    "5550319793": [
+      "0bd1f2725a1a7c51c1cd2e8b7f9b3fef0e5a9c753ee84bea708eefbee6832fbd"
+    ],
+    "10050148238": [
+      "b7aac9b3876e3f67d81e4ba4a5cc31cffb249421274147dc245ee2daaf7843c0"
+    ],
+    "12312382835": [
+      "77b594dada6c9c82bddcca7bcf82d90c4f9dfd65f3ef3947b897ba075cec469d"
+    ],
+    "12302764568": [
+      "dc4c1df302297fe4dcb27c88c307d7c85071891a1ef6c293d31416e8675a26d1"
+    ],
+    "7341578003": [
+      "b8cb78b3a47b7b608120b4d625a1aa8b73db3377f3e4674356f65083d445b7c5"
+    ],
+    "11368885826": [
+      "acb0223da278c9546ccd23bc9d42abe6bd6712f50b19aa889e64f5ad86cbfc27"
+    ]
+  }
+}
