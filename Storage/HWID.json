@@ -222,7 +222,7 @@
           "displayName": "tenso608",
           "userId": 11509239118,
           "firstSeen": 1798390490,
-          "lastSeen": 1798390491,
+          "lastSeen": 1798390490,
           "hits": 0,
           "executors": [
             "Delta"
@@ -415,6 +415,13 @@
       },
       {
         "at": 1798390491,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 11509239118,
+        "username": "tenso608"
+      },
+      {
+        "at": 1798390490,
         "reason": "Tampering: Tampering",
         "by": "antitamper",
         "userId": 11509239118,
