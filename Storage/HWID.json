@@ -255,6 +255,31 @@
           "games": []
         }
       }
+    },
+    "6ddee4c8140c2ea3007d42d8239e65e130d4e19174f5fb4d3a3b109b6685519e": {
+      "username": "Hiosefy",
+      "displayName": "Hiosefy",
+      "userId": 5506758578,
+      "bannedAt": 1798429946,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798429946,
+      "linkedHwids": [],
+      "accounts": {
+        "5506758578": {
+          "username": "Hiosefy",
+          "displayName": "Hiosefy",
+          "userId": 5506758578,
+          "firstSeen": 1798429946,
+          "lastSeen": 1798429946,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
     }
   },
   "violations": {
@@ -461,6 +486,15 @@
         "userId": 12103484903,
         "username": "Lost_me25"
       }
+    ],
+    "6ddee4c8140c2ea3007d42d8239e65e130d4e19174f5fb4d3a3b109b6685519e": [
+      {
+        "at": 1798429946,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 5506758578,
+        "username": "Hiosefy"
+      }
     ]
   },
   "linkedHwids": {
@@ -499,6 +533,9 @@
     ],
     "12103484903": [
       "53a26557cee9467336ffe9a647eb9f40f4a4d9d03fcf859e1a03995c34d1a6a3"
+    ],
+    "5506758578": [
+      "6ddee4c8140c2ea3007d42d8239e65e130d4e19174f5fb4d3a3b109b6685519e"
     ]
   }
 }
