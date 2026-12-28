@@ -305,6 +305,31 @@
           "games": []
         }
       }
+    },
+    "d071e7b09bf3db3bea90210a87ce38fdd3b542ad6631352541cf7ee8e9837c18": {
+      "username": "lovity_verity00",
+      "displayName": "lovity_verity00",
+      "userId": 12199738197,
+      "bannedAt": 1798471417,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798471417,
+      "linkedHwids": [],
+      "accounts": {
+        "12199738197": {
+          "username": "lovity_verity00",
+          "displayName": "lovity_verity00",
+          "userId": 12199738197,
+          "firstSeen": 1798471417,
+          "lastSeen": 1798471417,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
     }
   },
   "violations": {
@@ -529,6 +554,15 @@
         "userId": 12278267364,
         "username": "SABER78229"
       }
+    ],
+    "d071e7b09bf3db3bea90210a87ce38fdd3b542ad6631352541cf7ee8e9837c18": [
+      {
+        "at": 1798471417,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 12199738197,
+        "username": "lovity_verity00"
+      }
     ]
   },
   "linkedHwids": {
@@ -573,6 +607,9 @@
     ],
     "12278267364": [
       "537347a993964796e0a5d64164823de903c61419a3226ddec6a29ba8f1c85b03"
+    ],
+    "12199738197": [
+      "d071e7b09bf3db3bea90210a87ce38fdd3b542ad6631352541cf7ee8e9837c18"
     ]
   }
 }
