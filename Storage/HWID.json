@@ -280,6 +280,31 @@
           "games": []
         }
       }
+    },
+    "537347a993964796e0a5d64164823de903c61419a3226ddec6a29ba8f1c85b03": {
+      "username": "SABER78229",
+      "displayName": "SABER78229",
+      "userId": 12278267364,
+      "bannedAt": 1798454412,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798454412,
+      "linkedHwids": [],
+      "accounts": {
+        "12278267364": {
+          "username": "SABER78229",
+          "displayName": "SABER78229",
+          "userId": 12278267364,
+          "firstSeen": 1798454412,
+          "lastSeen": 1798454412,
+          "hits": 0,
+          "executors": [
+            "ScriptBlox"
+          ],
+          "games": []
+        }
+      }
     }
   },
   "violations": {
@@ -495,6 +520,15 @@
         "userId": 5506758578,
         "username": "Hiosefy"
       }
+    ],
+    "537347a993964796e0a5d64164823de903c61419a3226ddec6a29ba8f1c85b03": [
+      {
+        "at": 1798454412,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 12278267364,
+        "username": "SABER78229"
+      }
     ]
   },
   "linkedHwids": {
@@ -536,6 +570,9 @@
     ],
     "5506758578": [
       "6ddee4c8140c2ea3007d42d8239e65e130d4e19174f5fb4d3a3b109b6685519e"
+    ],
+    "12278267364": [
+      "537347a993964796e0a5d64164823de903c61419a3226ddec6a29ba8f1c85b03"
     ]
   }
 }
