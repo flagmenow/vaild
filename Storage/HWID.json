@@ -405,6 +405,31 @@
           "games": []
         }
       }
+    },
+    "7f657a44544b60c60bb9948589c371d85afc3a8858543fd92440c00ebf7e1ece": {
+      "username": "Alt256760",
+      "displayName": "Alt256760",
+      "userId": 10509203894,
+      "bannedAt": 1798585714,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798585714,
+      "linkedHwids": [],
+      "accounts": {
+        "10509203894": {
+          "username": "Alt256760",
+          "displayName": "Alt256760",
+          "userId": 10509203894,
+          "firstSeen": 1798585714,
+          "lastSeen": 1798585714,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
     }
   },
   "violations": {
@@ -665,6 +690,15 @@
         "userId": 4328081453,
         "username": "rainbow_dudu19"
       }
+    ],
+    "7f657a44544b60c60bb9948589c371d85afc3a8858543fd92440c00ebf7e1ece": [
+      {
+        "at": 1798585714,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 10509203894,
+        "username": "Alt256760"
+      }
     ]
   },
   "linkedHwids": {
@@ -721,6 +755,9 @@
     ],
     "4328081453": [
       "5d1b7e6d6ff5a271ab2100fbfaa118ae095abbd9e7830553333c075b8543db7b"
+    ],
+    "10509203894": [
+      "7f657a44544b60c60bb9948589c371d85afc3a8858543fd92440c00ebf7e1ece"
     ]
   }
 }
