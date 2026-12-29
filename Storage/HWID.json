@@ -355,6 +355,31 @@
           "games": []
         }
       }
+    },
+    "4f0e7927787b0932cdee7172051a6861999e329afd0908e03d14372a35d98523": {
+      "username": "AbbottLeonard25",
+      "displayName": "AbbottLeonard25",
+      "userId": 7542937795,
+      "bannedAt": 1798568229,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798568229,
+      "linkedHwids": [],
+      "accounts": {
+        "7542937795": {
+          "username": "AbbottLeonard25",
+          "displayName": "AbbottLeonard25",
+          "userId": 7542937795,
+          "firstSeen": 1798568229,
+          "lastSeen": 1798568229,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
     }
   },
   "violations": {
@@ -597,6 +622,15 @@
         "userId": 9425421073,
         "username": "void977331"
       }
+    ],
+    "4f0e7927787b0932cdee7172051a6861999e329afd0908e03d14372a35d98523": [
+      {
+        "at": 1798568229,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 7542937795,
+        "username": "AbbottLeonard25"
+      }
     ]
   },
   "linkedHwids": {
@@ -647,6 +681,9 @@
     ],
     "9425421073": [
       "f0300e640c7bc3003d93b78cc97dad7c65211cc26aedcf93336417a6d768dede"
+    ],
+    "7542937795": [
+      "4f0e7927787b0932cdee7172051a6861999e329afd0908e03d14372a35d98523"
     ]
   }
 }
