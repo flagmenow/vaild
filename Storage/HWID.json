@@ -380,6 +380,31 @@
           "games": []
         }
       }
+    },
+    "5d1b7e6d6ff5a271ab2100fbfaa118ae095abbd9e7830553333c075b8543db7b": {
+      "username": "rainbow_dudu19",
+      "displayName": "rainbow_dudu19",
+      "userId": 4328081453,
+      "bannedAt": 1798577901,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798577901,
+      "linkedHwids": [],
+      "accounts": {
+        "4328081453": {
+          "username": "rainbow_dudu19",
+          "displayName": "rainbow_dudu19",
+          "userId": 4328081453,
+          "firstSeen": 1798577901,
+          "lastSeen": 1798577901,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
     }
   },
   "violations": {
@@ -631,6 +656,15 @@
         "userId": 7542937795,
         "username": "AbbottLeonard25"
       }
+    ],
+    "5d1b7e6d6ff5a271ab2100fbfaa118ae095abbd9e7830553333c075b8543db7b": [
+      {
+        "at": 1798577901,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 4328081453,
+        "username": "rainbow_dudu19"
+      }
     ]
   },
   "linkedHwids": {
@@ -684,6 +718,9 @@
     ],
     "7542937795": [
       "4f0e7927787b0932cdee7172051a6861999e329afd0908e03d14372a35d98523"
+    ],
+    "4328081453": [
+      "5d1b7e6d6ff5a271ab2100fbfaa118ae095abbd9e7830553333c075b8543db7b"
     ]
   }
 }
