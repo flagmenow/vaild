@@ -430,6 +430,31 @@
           "games": []
         }
       }
+    },
+    "73115baf13ad21dbd0559bd662373f3c269001ca7f468cba8ac29769e7997eda": {
+      "username": "bzxxhdieo",
+      "displayName": "bzxxhdieo",
+      "userId": 10973042593,
+      "bannedAt": 1798594190,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798594190,
+      "linkedHwids": [],
+      "accounts": {
+        "10973042593": {
+          "username": "bzxxhdieo",
+          "displayName": "bzxxhdieo",
+          "userId": 10973042593,
+          "firstSeen": 1798594190,
+          "lastSeen": 1798594190,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
     }
   },
   "violations": {
@@ -699,6 +724,15 @@
         "userId": 10509203894,
         "username": "Alt256760"
       }
+    ],
+    "73115baf13ad21dbd0559bd662373f3c269001ca7f468cba8ac29769e7997eda": [
+      {
+        "at": 1798594190,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 10973042593,
+        "username": "bzxxhdieo"
+      }
     ]
   },
   "linkedHwids": {
@@ -758,6 +792,9 @@
     ],
     "10509203894": [
       "7f657a44544b60c60bb9948589c371d85afc3a8858543fd92440c00ebf7e1ece"
+    ],
+    "10973042593": [
+      "73115baf13ad21dbd0559bd662373f3c269001ca7f468cba8ac29769e7997eda"
     ]
   }
 }
