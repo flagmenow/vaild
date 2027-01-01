@@ -455,6 +455,31 @@
           "games": []
         }
       }
+    },
+    "ffee1f4467e5c3620ae459a07af9081ca36f38b2af786d33a1794dce3eb24f58": {
+      "username": "brendonomo113",
+      "displayName": "brendonomo113",
+      "userId": 12354238951,
+      "bannedAt": 1798763840,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798763840,
+      "linkedHwids": [],
+      "accounts": {
+        "12354238951": {
+          "username": "brendonomo113",
+          "displayName": "brendonomo113",
+          "userId": 12354238951,
+          "firstSeen": 1798763840,
+          "lastSeen": 1798763840,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
     }
   },
   "violations": {
@@ -733,6 +758,15 @@
         "userId": 10973042593,
         "username": "bzxxhdieo"
       }
+    ],
+    "ffee1f4467e5c3620ae459a07af9081ca36f38b2af786d33a1794dce3eb24f58": [
+      {
+        "at": 1798763840,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 12354238951,
+        "username": "brendonomo113"
+      }
     ]
   },
   "linkedHwids": {
@@ -795,6 +829,9 @@
     ],
     "10973042593": [
       "73115baf13ad21dbd0559bd662373f3c269001ca7f468cba8ac29769e7997eda"
+    ],
+    "12354238951": [
+      "ffee1f4467e5c3620ae459a07af9081ca36f38b2af786d33a1794dce3eb24f58"
     ]
   }
 }
